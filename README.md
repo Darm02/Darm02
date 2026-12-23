@@ -1,27 +1,29 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscuro.svg">
-  <img src="assets/portada-claro.svg" width="100%" alt="Red neuronal con David Rangel, desarrollador full stack, al centro, conectado con IA, backend, frontend, datos, mensajería, integraciones, automatización e infraestructura.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/red-neuronal-oscuro.svg">
+  <img src="assets/red-neuronal-claro.svg" width="100%" alt="Red neuronal con David Rangel, desarrollador full stack, al centro, conectado con IA, backend, frontend, datos, mensajería, integraciones, automatización e infraestructura.">
 </picture>
+</p>
 
 Hola, soy David. Me gusta conectar cosas: modelos de IA con datos reales, sistemas que no se hablaban entre sí y procesos complejos con interfaces fáciles de usar.
 
-### <img src="assets/icono-voz.svg" width="26" height="29" align="absmiddle" alt=""> Inteligencia artificial
+### <img src="assets/seccion-voz.svg" width="26" height="29" align="absmiddle" alt=""> Inteligencia artificial
 
 Agentes de texto y voz, bases de conocimiento y servidores MCP que les dan herramientas a los modelos.
 
-### <img src="assets/icono-red.svg" width="26" height="29" align="absmiddle" alt=""> Integraciones y automatización
+### <img src="assets/seccion-red.svg" width="26" height="29" align="absmiddle" alt=""> Integraciones y automatización
 
 APIs, webhooks, colas de mensajes con RabbitMQ y procesos en segundo plano. También módulos e integraciones para sistemas CRM, POS y ERP.
 
-### <img src="assets/icono-app.svg" width="26" height="29" align="absmiddle" alt=""> Backend
+### <img src="assets/seccion-app.svg" width="26" height="29" align="absmiddle" alt=""> Backend
 
 Servicios con Python y FastAPI, aplicaciones con PHP y Laravel, y bases de datos PostgreSQL y MySQL.
 
-### <img src="assets/icono-gestion.svg" width="26" height="29" align="absmiddle" alt=""> Frontend
+### <img src="assets/seccion-gestion.svg" width="26" height="29" align="absmiddle" alt=""> Frontend
 
 Paneles y aplicaciones web con TypeScript, React, Next.js y Tailwind CSS.
 
-### <img src="assets/icono-linux.svg" width="26" height="29" align="absmiddle" alt=""> Linux y open source
+### <img src="assets/seccion-linux.svg" width="26" height="29" align="absmiddle" alt=""> Linux y open source
 
 Trabajo constantemente con servidores Linux Ubuntu, y también me gusta usar Linux en el escritorio. Me interesan los proyectos open source.
 
@@ -47,4 +49,4 @@ Trabajo constantemente con servidores Linux Ubuntu, y también me gusta usar Lin
   <img src="assets/tech/ubuntu.svg" width="44" height="44" alt="Ubuntu" title="Ubuntu">
 </p>
 
-<img src="assets/icono-rust.svg" width="26" height="29" align="absmiddle" alt=""> Ahora estoy explorando **Rust**.
+<img src="assets/seccion-rust.svg" width="26" height="29" align="absmiddle" alt=""> Ahora estoy explorando **Rust**.
