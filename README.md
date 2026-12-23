@@ -5,7 +5,9 @@
 </picture>
 </p>
 
-**Desarrollador full stack.** Desarrollo integraciones y automatizaciones para sistemas empresariales (CRM, POS y ERP), desde el backend hasta la interfaz y el despliegue.
+Hola, soy David. Me gusta conectar cosas: modelos de IA con datos reales, sistemas que no se hablaban entre sí y procesos complejos con interfaces fáciles de usar.
+
+Soy desarrollador full stack y trabajo en integraciones y automatizaciones para sistemas empresariales (CRM, POS y ERP), desde el backend hasta la interfaz y el despliegue.
 
 ### <img src="assets/seccion-red.svg" width="26" height="29" align="absmiddle" alt=""> Qué hago
 
