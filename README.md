@@ -11,7 +11,7 @@
 
 - **Integraciones:** comunicación entre sistemas mediante APIs, webhooks y colas de mensajes con RabbitMQ.
 - **Automatización:** tareas programadas, procesos en segundo plano y flujos de trabajo en n8n.
-- **Inteligencia artificial:** agentes de texto y voz conectados a datos y sistemas mediante MCP.
+- **Inteligencia artificial:** agentes de texto y voz con LangGraph y LangChain, conectados a datos y sistemas mediante MCP, con búsqueda semántica en Qdrant y trazabilidad en Langfuse.
 - **Backend:** según el proyecto, servicios en Python con FastAPI o aplicaciones en PHP con Laravel.
 - **Frontend:** paneles y aplicaciones web con TypeScript, React y Next.js.
 - **Infraestructura:** despliegue con Docker y administración de servidores Ubuntu.
@@ -54,6 +54,10 @@
   <tr>
     <td><b>IA y automatización</b></td>
     <td>
+      <img src="assets/tech/langgraph.svg" width="36" height="36" alt="LangGraph" title="LangGraph">
+      <img src="assets/tech/langchain.svg" width="36" height="36" alt="LangChain" title="LangChain">
+      <img src="assets/tech/langfuse.svg" width="36" height="36" alt="Langfuse" title="Langfuse">
+      <img src="assets/tech/qdrant.svg" width="36" height="36" alt="Qdrant" title="Qdrant">
       <img src="assets/tech/modelcontextprotocol.svg" width="36" height="36" alt="MCP" title="MCP">
       <img src="assets/tech/n8n.svg" width="36" height="36" alt="n8n" title="n8n">
     </td>
